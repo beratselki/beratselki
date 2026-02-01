@@ -1,0 +1,131 @@
+:root {
+    --dark-blue: #1a2a6c;
+    --bright-blue: #3498db;
+    --white: #ffffff;
+    --gray: #f4f7f6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--gray);
+    color: #333;
+    line-height: 1.8;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    background: linear-gradient(to right, #1a2a6c, #b21f1f, #fdbb2d);
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* Hakkımda Kısmı */
+.about-section {
+    background: white;
+    padding: 30px;
+    margin-top: -40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+    object-fit: cover;
+    border: 5px solid var(--white);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.text-box {
+    flex: 1;
+    min-width: 300px;
+}
+
+h2 {
+    color: var(--dark-blue);
+    border-left: 5px solid var(--bright-blue);
+    padding-left: 15px;
+    margin: 30px 0 20px 0;
+}
+
+/* Deneyimler */
+.experience-item {
+    background: white;
+    margin-bottom: 20px;
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    gap: 20px;
+    transition: 0.3s;
+}
+
+.experience-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.date {
+    font-weight: bold;
+    color: #e74c3c;
+    min-width: 120px;
+}
+
+/* Hobiler */
+.hobbies ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.hobbies li {
+    background: var(--dark-blue);
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #888;
+}
+
+/* Telefon Uyumu */
+@media (max-width: 768px) {
+    .about-content {
+        justify-content: center;
+        text-align: center;
+    }
+    .experience-item {
+        flex-direction: column;
+    }
+}
